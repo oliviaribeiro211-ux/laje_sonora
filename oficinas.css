@@ -176,6 +176,31 @@ h1, h2, h3 {
 
 .etiquetas {
     margin-top: 16px;
+    display: flex;
     gap: 8px;
 
+}
+
+.etiqueta {
+    background-color: var(--branco);
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.oficina-detalhes {
+    width: 220px;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.oficina-detalhes strong {
+    font-size: 17px;
+}
+
+.oficina-detalhes a {
+    margin-top: 10px;
+    font-weight: 700;
 }
